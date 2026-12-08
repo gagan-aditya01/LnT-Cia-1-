@@ -1,0 +1,14 @@
+{
+    "questionNumber": 8,
+    "topic": "JSON.parse() and JSON.stringify()",
+    "question": "What is the difference between JSON.parse() and JSON.stringify()?",
+    "answer": [
+        "1. JSON.parse() converts a JSON string into a JavaScript object.",
+        "2. JSON.stringify() converts a JavaScript object into a JSON string."
+    ],
+    "relevantInfo": {
+        "parseExample": "JSON.parse('{\"name\":\"Alice\"}')",
+        "stringifyExample": "JSON.stringify({ name: 'Alice' })",
+        "useCase": "Deserializing received JSON data and serializing objects before sending"
+    }
+}

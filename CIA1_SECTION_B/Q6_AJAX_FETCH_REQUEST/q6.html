@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q6 - Simple AJAX Fetch Request</title>
+</head>
+<body>
+
+    <h2>Q6 - Simple AJAX Fetch Request</h2>
+
+    <script>
+        // Fetch user 1 details from the JSONPlaceholder API
+        fetch("https://jsonplaceholder.typicode.com/users/1")
+            .then(response => {
+                // Check if the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("HTTP error! Status: " + response.status);
+                }
+                // Convert the response into JSON
+                return response.json();
+            })
+            .then(data => {
+                // Display the user's name in the console
+                console.log("----- QUESTION 6 -----");
+                console.log("User Name:", data.name);
+            })
+            .catch(error => {
+                // Handle any errors during the fetch request
+                console.error("Error fetching user details:", error);
+            });
+    </script>
+
+</body>
+</html>

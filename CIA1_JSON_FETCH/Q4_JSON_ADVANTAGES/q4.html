@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Question 4 - Advantages of JSON</title>
+</head>
+<body>
+
+    <h2>Q4 - Advantages of JSON</h2>
+
+    <script>
+        // Fetch the corresponding JSON file for Question 4
+        fetch("q4.json")
+            .then(response => {
+                // Check if the response status is OK
+                if (!response.ok) {
+                    throw new Error("JSON file not found (Status: " + response.status + ")");
+                }
+                // Convert the JSON response into a JavaScript object
+                return response.json();
+            })
+            .then(data => {
+                // Output the question, answer points, and JSON data to the console
+                console.log("----- QUESTION " + data.questionNumber + " -----");
+                console.log("Question:", data.question);
+                console.log("Answer:");
+                data.answer.forEach(point => console.log("  " + point));
+                console.log("Relevant Info:", data.relevantInfo);
+                console.log("Fetched JSON Data:", data);
+            })
+            .catch(error => {
+                // Handle errors if the fetch request fails
+                console.error("Error fetching q4.json:", error);
+            });
+    </script>
+
+</body>
+</html>

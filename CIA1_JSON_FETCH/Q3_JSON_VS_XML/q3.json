@@ -1,0 +1,14 @@
+{
+    "questionNumber": 3,
+    "topic": "JSON vs XML",
+    "question": "Write any two differences between JSON and XML.",
+    "answer": [
+        "1. JSON uses key-value pairs, whereas XML uses opening and closing tags.",
+        "2. JSON is generally lighter and easier to parse, whereas XML is more verbose."
+    ],
+    "relevantInfo": {
+        "jsonFormat": "Key-value pairs",
+        "xmlFormat": "Tag-based tree structure",
+        "parsingInJS": "JSON.parse() is built-in; XML requires DOMParser"
+    }
+}

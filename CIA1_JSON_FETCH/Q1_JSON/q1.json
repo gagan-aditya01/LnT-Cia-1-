@@ -1,0 +1,12 @@
+{
+    "questionNumber": 1,
+    "topic": "JSON",
+    "question": "What is JSON? Expand JSON.",
+    "answer": "JSON stands for JavaScript Object Notation. It is a lightweight data-interchange format used to store and exchange data between applications.",
+    "relevantInfo": {
+        "fullForm": "JavaScript Object Notation",
+        "mimeType": "application/json",
+        "fileExtension": ".json",
+        "syntaxBasis": "Key-value pairs and ordered lists"
+    }
+}

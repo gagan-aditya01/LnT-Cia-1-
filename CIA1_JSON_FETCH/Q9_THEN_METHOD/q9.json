@@ -1,0 +1,11 @@
+{
+    "questionNumber": 9,
+    "topic": ".then() Method",
+    "question": "What is the purpose of the .then() method in Fetch API?",
+    "answer": "The .then() method handles the successful resolution of a Promise and processes the response or returned data.",
+    "relevantInfo": {
+        "chaining": "Multiple .then() calls can be chained in sequence",
+        "firstThen": "Typically validates response.ok and calls response.json()",
+        "secondThen": "Receives the parsed data for further processing"
+    }
+}

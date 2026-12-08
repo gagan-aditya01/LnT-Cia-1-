@@ -1,0 +1,12 @@
+{
+    "questionNumber": 2,
+    "topic": "XML",
+    "question": "What is XML? Expand XML.",
+    "answer": "XML stands for Extensible Markup Language. It is a markup language used to store, organize, and transport data using custom tags.",
+    "relevantInfo": {
+        "fullForm": "Extensible Markup Language",
+        "mimeType": "application/xml",
+        "fileExtension": ".xml",
+        "syntaxBasis": "Custom opening and closing tags"
+    }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q7 - Fetch and Display Phone Number</title>
+</head>
+<body>
+
+    <h2>Q7 - Fetch and Display Phone Number</h2>
+
+    <script>
+        // Fetch user 3 details from the JSONPlaceholder API
+        fetch("https://jsonplaceholder.typicode.com/users/3")
+            .then(response => {
+                // Verify that the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("HTTP error! Status: " + response.status);
+                }
+                // Parse the response body as JSON
+                return response.json();
+            })
+            .then(data => {
+                // Access and display the user's phone number in the console
+                console.log("----- QUESTION 7 -----");
+                console.log("User Name:", data.name);
+                console.log("Phone Number:", data.phone);
+            })
+            .catch(error => {
+                // Handle any errors encountered during fetch
+                console.error("Error fetching phone number:", error);
+            });
+    </script>
+
+</body>
+</html>

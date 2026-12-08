@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q2 - Access JSON Properties</title>
+</head>
+<body>
+
+    <h2>Q2 - Access JSON Properties</h2>
+
+    <script>
+        // Fetch the local q2.json file using a relative path
+        fetch("q2.json")
+            .then(response => {
+                // Check if the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("Failed to load q2.json (Status: " + response.status + ")");
+                }
+                // Convert the response into a JavaScript object
+                return response.json();
+            })
+            .then(data => {
+                // Display the student's name and city in the console
+                console.log("----- QUESTION 2 -----");
+                console.log("Student Name:", data.name);
+                console.log("Student City:", data.city);
+            })
+            .catch(error => {
+                // Handle any errors that occur during fetch
+                console.error("Error fetching q2.json:", error);
+            });
+    </script>
+
+</body>
+</html>

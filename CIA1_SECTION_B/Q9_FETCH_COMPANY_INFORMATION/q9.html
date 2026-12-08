@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q9 - Fetch and Display Company Information</title>
+</head>
+<body>
+
+    <h2>Q9 - Fetch and Display Company Information</h2>
+
+    <script>
+        // Fetch user 4 details from the JSONPlaceholder API
+        fetch("https://jsonplaceholder.typicode.com/users/4")
+            .then(response => {
+                // Check if the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("HTTP error! Status: " + response.status);
+                }
+                // Parse the JSON response
+                return response.json();
+            })
+            .then(data => {
+                // Access and display the user's company name and website in the console
+                console.log("----- QUESTION 9 -----");
+                console.log("Company Name:", data.company.name);
+                console.log("Website:", data.website);
+            })
+            .catch(error => {
+                // Handle any errors during the fetch operation
+                console.error("Error fetching company information:", error);
+            });
+    </script>
+
+</body>
+</html>

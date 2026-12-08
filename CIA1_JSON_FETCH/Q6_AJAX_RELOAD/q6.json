@@ -1,0 +1,11 @@
+{
+    "questionNumber": 6,
+    "topic": "AJAX Page Reload",
+    "question": "Does AJAX require a complete webpage reload to update data? (Yes/No)",
+    "answer": "No. AJAX updates data asynchronously without requiring a complete webpage reload.",
+    "relevantInfo": {
+        "shortAnswer": "No",
+        "mechanism": "Background HTTP requests update only the required DOM elements",
+        "userExperience": "Faster and smoother page updates"
+    }
+}

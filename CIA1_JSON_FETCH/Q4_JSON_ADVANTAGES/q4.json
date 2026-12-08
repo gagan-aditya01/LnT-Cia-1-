@@ -1,0 +1,20 @@
+{
+    "questionNumber": 4,
+    "topic": "Advantages of JSON",
+    "question": "What are the advantages of using JSON for data exchange?",
+    "answer": [
+        "1. Lightweight and compact.",
+        "2. Easy to read and understand.",
+        "3. Easy to parse using JavaScript.",
+        "4. Supports data exchange between different applications."
+    ],
+    "relevantInfo": {
+        "languageIndependent": true,
+        "nativeSupportInJS": true,
+        "commonUseCases": [
+            "REST APIs",
+            "Configuration files",
+            "NoSQL databases like MongoDB"
+        ]
+    }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Question 6 - AJAX Page Reload</title>
+</head>
+<body>
+
+    <h2>Q6 - AJAX Page Reload</h2>
+
+    <script>
+        // Fetch the corresponding JSON file for Question 6
+        fetch("q6.json")
+            .then(response => {
+                // Check if the request succeeded
+                if (!response.ok) {
+                    throw new Error("JSON file not found (Status: " + response.status + ")");
+                }
+                // Parse the response body as JSON
+                return response.json();
+            })
+            .then(data => {
+                // Log the question, answer, and full JSON data to the browser console
+                console.log("----- QUESTION " + data.questionNumber + " -----");
+                console.log("Question:", data.question);
+                console.log("Answer:", data.answer);
+                console.log("Relevant Info:", data.relevantInfo);
+                console.log("Fetched JSON Data:", data);
+            })
+            .catch(error => {
+                // Log any errors to the console
+                console.error("Error fetching q6.json:", error);
+            });
+    </script>
+
+</body>
+</html>

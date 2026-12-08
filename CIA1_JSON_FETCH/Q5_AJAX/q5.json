@@ -1,0 +1,11 @@
+{
+    "questionNumber": 5,
+    "topic": "AJAX",
+    "question": "What is AJAX? Expand AJAX.",
+    "answer": "AJAX stands for Asynchronous JavaScript and XML. It allows web pages to exchange data with a server asynchronously without reloading the entire webpage.",
+    "relevantInfo": {
+        "fullForm": "Asynchronous JavaScript and XML",
+        "keyBenefit": "Updates parts of a web page without a full page reload",
+        "modernAlternative": "Fetch API"
+    }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Question 10 - .catch() Method</title>
+</head>
+<body>
+
+    <h2>Q10 - .catch() Method</h2>
+
+    <script>
+        // Fetch the corresponding JSON file for Question 10
+        fetch("q10.json")
+            .then(response => {
+                // Check if the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("JSON file not found (Status: " + response.status + ")");
+                }
+                // Parse the response as JSON
+                return response.json();
+            })
+            .then(data => {
+                // Output the question, answer, and full JSON data in the console
+                console.log("----- QUESTION " + data.questionNumber + " -----");
+                console.log("Question:", data.question);
+                console.log("Answer:", data.answer);
+                console.log("Relevant Info:", data.relevantInfo);
+                console.log("Fetched JSON Data:", data);
+            })
+            .catch(error => {
+                // Handle any rejected Promises or thrown errors
+                console.error("Error fetching q10.json:", error);
+            });
+    </script>
+
+</body>
+</html>

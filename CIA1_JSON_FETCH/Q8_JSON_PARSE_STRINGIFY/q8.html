@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Question 8 - JSON.parse() and JSON.stringify()</title>
+</head>
+<body>
+
+    <h2>Q8 - JSON.parse() and JSON.stringify()</h2>
+
+    <script>
+        // Fetch the corresponding JSON file for Question 8
+        fetch("q8.json")
+            .then(response => {
+                // Check if the response is successful
+                if (!response.ok) {
+                    throw new Error("JSON file not found (Status: " + response.status + ")");
+                }
+                // Parse the response body as JSON
+                return response.json();
+            })
+            .then(data => {
+                // Display the question, numbered differences, and full JSON data in the console
+                console.log("----- QUESTION " + data.questionNumber + " -----");
+                console.log("Question:", data.question);
+                console.log("Answer:");
+                data.answer.forEach(point => console.log("  " + point));
+                console.log("Relevant Info:", data.relevantInfo);
+                console.log("Fetched JSON Data:", data);
+            })
+            .catch(error => {
+                // Handle any errors during fetching or parsing
+                console.error("Error fetching q8.json:", error);
+            });
+    </script>
+
+</body>
+</html>

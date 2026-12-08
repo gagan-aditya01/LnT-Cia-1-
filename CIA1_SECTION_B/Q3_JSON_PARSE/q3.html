@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q3 - Convert JSON into JavaScript Object</title>
+</head>
+<body>
+
+    <h2>Q3 - Convert JSON into JavaScript Object</h2>
+
+    <script>
+        // Declare the given JSON string
+        let student = '{"name":"Ravi","age":24}';
+
+        // Convert the JSON string into a JavaScript object using JSON.parse()
+        let studentObj = JSON.parse(student);
+
+        // Display the complete JavaScript object and the student's name in the console
+        console.log("----- QUESTION 3 -----");
+        console.log("Parsed Object:", studentObj);
+        console.log("Student Name:", studentObj.name);
+    </script>
+
+</body>
+</html>

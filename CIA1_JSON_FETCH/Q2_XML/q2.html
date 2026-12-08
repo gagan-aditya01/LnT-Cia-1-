@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Question 2 - XML</title>
+</head>
+<body>
+
+    <h2>Q2 - XML</h2>
+
+    <script>
+        // Fetch the corresponding JSON file for Question 2
+        fetch("q2.json")
+            .then(response => {
+                // Check if the HTTP response is successful
+                if (!response.ok) {
+                    throw new Error("JSON file not found (Status: " + response.status + ")");
+                }
+                // Convert the response stream into a JavaScript object
+                return response.json();
+            })
+            .then(data => {
+                // Print the question details and fetched data exclusively to the browser console
+                console.log("----- QUESTION " + data.questionNumber + " -----");
+                console.log("Question:", data.question);
+                console.log("Answer:", data.answer);
+                console.log("Relevant Info:", data.relevantInfo);
+                console.log("Fetched JSON Data:", data);
+            })
+            .catch(error => {
+                // Log any errors encountered during the fetch operation
+                console.error("Error fetching q2.json:", error);
+            });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Q8 - Display Multiple Users</title>
+</head>
+<body>
+
+    <h2>Q8 - Display Multiple Users</h2>
+
+    <script>
+        // Fetch all users from the JSONPlaceholder API
+        fetch("https://jsonplaceholder.typicode.com/users")
+            .then(response => {
+                // Check if the response is successful
+                if (!response.ok) {
+                    throw new Error("HTTP error! Status: " + response.status);
+                }
+                // Convert the response into a JavaScript array of user objects
+                return response.json();
+            })
+            .then(users => {
+                // Iterate through all users using forEach() and display each user's name
+                console.log("----- QUESTION 8 -----");
+                console.log("All User Names:");
+                users.forEach((user, index) => {
+                    console.log((index + 1) + ". " + user.name);
+                });
+            })
+            .catch(error => {
+                // Handle any fetch or parsing errors
+                console.error("Error fetching users:", error);
+            });
+    </script>
+
+</body>
+</html>

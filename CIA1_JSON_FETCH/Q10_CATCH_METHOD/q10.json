@@ -1,0 +1,14 @@
+{
+    "questionNumber": 10,
+    "topic": ".catch() Method",
+    "question": "What is the purpose of the .catch() method in Fetch API?",
+    "answer": "The .catch() method handles errors or rejected Promises during a fetch operation.",
+    "relevantInfo": {
+        "triggersOn": [
+            "Network failures",
+            "Errors thrown manually (e.g., when !response.ok)",
+            "JSON parsing errors"
+        ],
+        "placement": "Usually placed at the end of a Promise chain"
+    }
+}
